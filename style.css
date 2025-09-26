@@ -1,0 +1,92 @@
+html,body {
+    height: 100%;
+    background-color: black;
+    display: grid;
+    place-items: center;
+    color: white;
+}
+
+.main-container {
+    width: 40vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(38, 35, 35);
+    padding: 35px;
+    border-radius: 8px;
+}
+
+input {
+    background-color: #e0e0e0;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-right: 20px;
+}
+
+button {
+    background-color: purple;   /* purple background */
+    color: white;                /* white text */
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 120px;
+}
+
+.add-btn:hover {
+    background-color: #5e2b97;
+    transform: scaleX(1.1);
+}
+
+/* Style the list items */
+
+ul{
+  width: 20vw;
+}
+
+
+li {
+  background-color: #9c6b6b; /* light grey background */
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: sans-serif;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  font-weight: bold;
+  font-family: Cambria;
+}
+
+/* Style the delete button */
+li button {
+  background-color: #ff1900; /* red */
+  color: white;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+li button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px #234a28;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;   /* Line ko mota banata hai */
+  text-decoration-color: #ff5e5e;   /* Lal jaisi line for visibility */
+  color: #ececec;                   /* White se halka gray for contrast */
+  font-weight: bold;                /* Text thoda mota dikhne lage */
+  opacity: 0.8;                     /* Thoda halka effect, par readable */
+}
+
